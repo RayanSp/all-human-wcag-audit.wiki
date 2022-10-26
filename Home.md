@@ -17,3 +17,7 @@ Dit is nogmaals een probleem voor mensen die een screenreader gebruiken. Blinde 
 
 ## Background and foreground colors do not have a sufficient contrast ratio
 Nog een probleem wat uit de test kwam is dat sommige text moeilijk te lezen zal zijn voor sommige gebruikers. Ik denk dat dit makkelijk op te lossen is in code door kleuren te gebruiken die meer van elkaar verschillen.
+
+
+### Keyboard navigatie
+Ik heb handmatig een keyboard navigatie test uitgevoerd. Dit doe je door enkel je keyboard, dus niet je muis, te gebruiken bij de website. De bedoeling is dan om te kijken of je alleen met een keyboard alles kan bereiken op een website. Op de website van Diemernieuws is dit gelukt, ik kwam overal terecht door TAB en ENTER te gebruiken. 
