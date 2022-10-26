@@ -8,14 +8,14 @@ Dit is een website waar al het nieuws in de omgeving Diemen, mijn woon- en geboo
 
 Uit de test bleek dus dat er zich wat problemen bevonden in de website. 
 
-## Buttons do not have a accessible name
+## 1. Buttons do not have a accessible name
 Dit houdt in dat wanneer mensen met een beperking, in dit geval blinde mensen, een screenreader gebruiken. Dat de screenreader elke button, 'button' noemen. Voor blinde mensen is het dan natuurlijk lastig om te begrijpen wat de button voor functie heeft. 
 Om dit op te lossen in code zou ik de button een classnaam geven. Om een voorbeeld te geven, een button die ervoor zorgt dat je weer naar de home-pagina gaat, de naam 'home-button' geven. 
 
-## Links do not have a discernible name
+## 2. Links do not have a discernible name
 Dit is nogmaals een probleem voor mensen die een screenreader gebruiken. Blinde mensen kunnen namelijk geen foto's zien, op de website van Diemernieuws heeft de foto geen omschrijving gekregen. Stel je voor de screenreader leest een artikel voor over een tennistoernooi en er staat een foto bij, is het handig als er in de code een omschrijving van de foto. Zodat de gebruiker een beeld in zijn of haar hoofd heeft van de foto. In code zou ik dit op lossen door alt text toe te voegen bij de image. 
 
-## Background and foreground colors do not have a sufficient contrast ratio
+## 3. Background and foreground colors do not have a sufficient contrast ratio
 Nog een probleem wat uit de test kwam is dat sommige text moeilijk te lezen zal zijn voor sommige gebruikers. Ik denk dat dit makkelijk op te lossen is in code door kleuren te gebruiken die meer van elkaar verschillen.
 
 
