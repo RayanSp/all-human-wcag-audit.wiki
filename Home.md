@@ -14,3 +14,6 @@ Om dit op te lossen in code zou ik de button een classnaam geven. Om een voorbee
 
 ## Links do not have a discernible name
 Dit is nogmaals een probleem voor mensen die een screenreader gebruiken. Blinde mensen kunnen namelijk geen foto's zien, op de website van Diemernieuws heeft de foto geen omschrijving gekregen. Stel je voor de screenreader leest een artikel voor over een tennistoernooi en er staat een foto bij, is het handig als er in de code een omschrijving van de foto. Zodat de gebruiker een beeld in zijn of haar hoofd heeft van de foto. In code zou ik dit op lossen door alt text toe te voegen bij de image. 
+
+## Background and foreground colors do not have a sufficient contrast ratio
+Nog een probleem wat uit de test kwam is dat sommige text moeilijk te lezen zal zijn voor sommige gebruikers. Ik denk dat dit makkelijk op te lossen is in code door kleuren te gebruiken die meer van elkaar verschillen.
