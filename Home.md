@@ -21,3 +21,8 @@ Nog een probleem wat uit de test kwam is dat sommige text moeilijk te lezen zal 
 
 # Keyboard navigatie
 Ik heb handmatig een keyboard navigatie test uitgevoerd. Dit doe je door enkel je keyboard, dus niet je muis, te gebruiken bij de website. De bedoeling is dan om te kijken of je alleen met een keyboard alles kan bereiken op een website. Op de website van Diemernieuws is dit gelukt, ik kwam overal terecht door TAB en ENTER te gebruiken. 
+
+
+# Headings and Landmark test
+Ik heb ook handmatig de Headings en Landmark test uitgevoerd. Het doel van deze test is om te kijken of er bij belangrijke buttons een <span> of <nav> word gebruikt. Dit omdat screenreaders hier het eerst naar zoeken voor zo ver ik heb begrepen. Op de website van Diemernieuws is dit het geval. De belangrijke buttons die op de navbar staan hebben een <nav>. 
+
