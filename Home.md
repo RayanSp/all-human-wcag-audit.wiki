@@ -26,3 +26,6 @@ Ik heb handmatig een keyboard navigatie test uitgevoerd. Dit doe je door enkel j
 # Headings and Landmark test
 Ik heb ook handmatig de Headings en Landmark test uitgevoerd. Het doel van deze test is om te kijken of er bij belangrijke buttons een <span> of <nav> word gebruikt. Dit omdat screenreaders hier het eerst naar zoeken voor zo ver ik heb begrepen. Op de website van Diemernieuws is dit het geval. De belangrijke buttons die op de navbar staan hebben een <nav>. 
 
+
+# interactive elements test
+Door deze test te doen check je of je jezelf kan navigeren op een website doormiddel van een toetsenbord, screenreader, voice control, etc. Dit is volledig functioneel op deze website. Hier zit dus geen verbetering in.
