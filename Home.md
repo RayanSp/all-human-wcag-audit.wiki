@@ -24,7 +24,11 @@ Ik heb handmatig een keyboard navigatie test uitgevoerd. Dit doe je door enkel j
 
 
 ## Headings and Landmark test
-Ik heb ook handmatig de Headings en Landmark test uitgevoerd. Het doel van deze test is om te kijken of er bij belangrijke buttons een <span> of <nav> word gebruikt. Dit omdat screenreaders hier het eerst naar zoeken voor zo ver ik heb begrepen. Op de website van Diemernieuws is dit het geval. De belangrijke buttons die op de navbar staan hebben een <nav>. 
+Een headings and Landmark test, test de navigatie op een website. Wanneer een blind persoon een naar een onbekende website gaat word er natuurlijk gebruik gemaakt van een screenreader. Een screenreader zoekt in het eerste geval altijd naar een heading, denk hierbij aan h1, h2, etc. Dit doet de screenreader op volgorde. Vervolgens gaat de screenreader door naar nav of main elementen. 
+
+Ik ben eens naar de code wezen kijken van Diemernieuws. Hier word enkel gebruik gemaakt van H4 en in de header word een nav gebruikt wat dan weer wel handig is. 
+
+Ik ben er van overtuigd dat hier wel verbetering inzit, door ook H1, H2 en eventueel H3 te gebruiken. Dit maakt het voor de screenreader duidelijk wat belangrijk is en minder. Ook leest de screenreader alles in de juiste volgorde voor. 
 
 
 ## interactive elements test
